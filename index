@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Modul Informatika: Jaringan Komputer dan Internet</title>
+    <!-- Memuat Tailwind CSS untuk styling yang cepat dan responsif -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7fafc;
+        }
+        .module-section {
+            scroll-margin-top: 5rem;
+        }
+        /* Custom scrollbar for better feel */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #4299e1;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #e2e8f0;
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+
+    <!-- Header / Navbar -->
+    <header class="sticky top-0 bg-white shadow-lg z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-blue-600">E-Modul: Jaringan & Internet</h1>
+            <nav class="hidden md:flex space-x-4">
+                <a href="#tahap1" class="text-gray-600 hover:text-blue-600 transition duration-150 p-2 rounded-lg">Tahap 1: Pengalaman Nyata</a>
+                <a href="#tahap2" class="text-gray-600 hover:text-blue-600 transition duration-150 p-2 rounded-lg">Tahap 2: Refleksi</a>
+                <a href="#tahap3" class="text-gray-600 hover:text-blue-600 transition duration-150 p-2 rounded-lg">Tahap 3: Konsep</a>
+                <a href="#tahap4" class="text-gray-600 hover:text-blue-600 transition duration-150 p-2 rounded-lg">Tahap 4: Aksi</a>
+                <a href="#asesmen" class="text-gray-600 hover:text-blue-600 transition duration-150 p-2 rounded-lg font-semibold">Asesmen Akhir</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto p-4 sm:p-6 lg:p-8">
+
+        <!-- Info Modul -->
+        <section class="mb-10 p-6 bg-blue-50 rounded-xl shadow-md border-l-4 border-blue-500">
+            <h2 class="text-3xl font-bold text-blue-700 mb-2">Selamat Datang, Sobat Informatika!</h2>
+            <p class="text-gray-700">Modul ini akan mengajakmu menyelami dunia **Jaringan Komputer dan Internet** sambil menumbuhkan **Cinta Diri & Sesama** melalui koneksi yang lancar. Siap untuk bereksperimen?</p>
+            <p class="mt-2 text-sm text-blue-600 font-semibold">Target: MTs Kelas VII/VIII | Topik: Jaringan Komputer dan Internet</p>
+        </section>
+
+        <!-- TAHAP 1: CONCRETE EXPERIENCE (Pengalaman Nyata) -->
+        <section id="tahap1" class="module-section bg-white p-6 rounded-xl shadow-lg mb-10">
+            <h2 class="text-3xl font-bold text-gray-800 mb-6 border-b-2 pb-2 text-blue-500">
+                <span class="text-4xl mr-2">1</span> Pengalaman Nyata (Concrete Experience)
+            </h2>
+            
+            <p class="text-lg text-gray-700 mb-4">Bayangkan ini: Kamu sedang asyik *video call* atau mengunggah tugas penting, TAPI tiba-tiba koneksi terputus! Bagaimana rasanya?</p>
+
+            <!-- Video Studi Kasus -->
+            <div class="aspect-video bg-gray-200 rounded-lg overflow-hidden mb-6">
+                <!-- Gunakan iframe untuk video YouTube. URL diperbaiki menggunakan format embed ID video -->
+                <iframe id="video-ce" width="100%" height="100%" src="https://www.youtube.com/embed/oHLabJiGl_Q" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen class="w-full h-full"></iframe>
+            </div>
+
+            <!-- Aktivitas Siswa 1 -->
+            <div class="p-4 bg-yellow-50 border-l-4 border-yellow-500 rounded-lg mb-6">
+                <h3 class="text-xl font-semibold text-yellow-800 mb-2">Aktivitas: Apa Yang Kamu Rasa?</h3>
+                <label for="perasaan" class="block text-gray-700 mb-2">Setelah menonton, tuliskan **1-2 kata** yang menggambarkan perasaanmu saat jaringan/internet bermasalah:</label>
+                <input type="text" id="perasaan" class="w-full p-2 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500" placeholder="Contoh: Kesal, Frustrasi, Sedih">
+            </div>
+
+            <!-- Asesmen Formatif 1 (Kuis Benar/Salah) -->
+            <div class="p-6 bg-red-50 border border-red-200 rounded-lg">
+                <h3 class="text-xl font-semibold text-red-700 mb-4">Cek Pemahaman Awal (Formatif 1)</h3>
+                <div id="quiz-f1" class="space-y-3">
+                    <!-- Soal 1 -->
+                    <div class="p-3 bg-white rounded-lg shadow-sm flex justify-between items-center">
+                        <p>1. Internet dan Jaringan Lokal (LAN) adalah hal yang sama.</p>
+                        <div class="space-x-2">
+                            <button onclick="checkAnswer('f1q1', 'salah')" class="bg-red-500 hover:bg-red-600 text-white font-bold py-2 px-4 rounded-lg transition duration-150">Salah</button>
+                            <button onclick="checkAnswer('f1q1', 'benar')" class="bg-green-500 hover:bg-green-600 text-white font-bold py-2 px-4 rounded-lg transition duration-150">Benar</button>
+                        </div>
+                    </div>
+                    <!-- Soal 2 -->
+                    <div class="p-3 bg-white rounded-lg shadow-sm flex justify-between items-center">
+                        <p>2. Koneksi internet yang buruk bisa membuat kita merasa marah atau kesal.</p>
+                        <div class="space-x-2">
+                            <button onclick="checkAnswer('f1q2', 'salah')" class="bg-red-500 hover:bg-red-600 text-white font-bold py-2 px-4 rounded-lg transition duration-150">Salah</button>
+                            <button onclick="checkAnswer('f1q2', 'benar')" class="bg-green-500 hover:bg-green-600 text-white font-bold py-2 px-4 rounded-lg transition duration-150">Benar</button>
+                        </div>
+                    </div>
+                    <div id="f1-feedback" class="mt-4 text-center font-bold"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TAHAP 2: REFLECTIVE OBSERVATION (Observasi Reflektif) -->
+        <section id="tahap2" class="module-section bg-white p-6 rounded-xl shadow-lg mb-10">
+            <h2 class="text-3xl font-bold text-gray-800 mb-6 border-b-2 pb-2 text-green-500">
+                <span class="text-4xl mr-2">2</span> Observasi Reflektif (Reflective Observation)
+            </h2>
+
+            <p class="text-lg text-gray-700 mb-4">Koneksi yang lancar bukan cuma soal teknologi, tapi juga soal **Cinta Sesama** dan **Cinta Diri**. Saat jaringan lancar, kita bisa berkomunikasi dengan baik, menunjukkan kepedulian, dan menjaga emosi kita sendiri.</p>
+
+            <!-- Video Refleksi -->
+            <div class="aspect-video bg-gray-200 rounded-lg overflow-hidden mb-6">
+                <!-- Video tentang pentingnya komunikasi dan jaringan. URL diperbaiki menggunakan format embed ID video -->
+                <iframe id="video-ro" width="100%" height="100%" src="https://www.youtube.com/embed/HVlfM49FtJM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen class="w-full h-full"></iframe>
+            </div>
+
+            <!-- Aktivitas Siswa 2 (Refleksi Digital) -->
+            <div class="p-4 bg-purple-50 border-l-4 border-purple-500 rounded-lg mb-6">
+                <h3 class="text-xl font-semibold text-purple-800 mb-2">Aktivitas: Cinta Sesama melalui Jaringan</h3>
+                <label for="refleksi-sesama" class="block text-gray-700 mb-2">Bagaimana internet/jaringan yang lancar dapat membantu saya menunjukkan kepedulian (**Cinta Sesama**) kepada teman/keluarga?</label>
+                <textarea id="refleksi-sesama" rows="3" class="w-full p-2 border border-gray-300 rounded-lg focus:ring-purple-500 focus:border-purple-500" placeholder="Tuliskan jawabanmu di sini..."></textarea>
+            </div>
+
+            <!-- Asesmen Formatif 2 (Skala Sikap Likert) -->
+            <div class="p-6 bg-teal-50 border border-teal-200 rounded-lg">
+                <h3 class="text-xl font-semibold text-teal-700 mb-4">Self-Reflection (Formatif 2)</h3>
+                <div id="quiz-f2" class="space-y-4">
+                    <p class="font-medium text-gray-700">Pilih tingkat persetujuanmu (1=Tidak Setuju, 5=Sangat Setuju):</p>
+                    <!-- Soal 1 (Skala Sikap) -->
+                    <div class="p-3 bg-white rounded-lg shadow-sm">
+                        <p class="mb-2">1. Saya merasa bersyukur dengan adanya jaringan internet yang membantu saya terhubung dengan orang lain.</p>
+                        <div class="flex justify-around">
+                            <label><input type="radio" name="f2q1" value="1" class="mr-1"> 1</label>
+                            <label><input type="radio" name="f2q1" value="2" class="mr-1"> 2</label>
+                            <label><input type="radio" name="f2q1" value="3" class="mr-1"> 3</label>
+                            <label><input type="radio" name="f2q1" value="4" class="mr-1"> 4</label>
+                            <label><input type="radio" name="f2q1" value="5" class="mr-1"> 5</label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TAHAP 3: ABSTRACT CONCEPTUALIZATION (Konseptualisasi Abstrak) -->
+        <section id="tahap3" class="module-section bg-white p-6 rounded-xl shadow-lg mb-10">
+            <h2 class="text-3xl font-bold text-gray-800 mb-6 border-b-2 pb-2 text-orange-500">
+                <span class="text-4xl mr-2">3</span> Konseptualisasi Abstrak (Abstract Conceptualization)
+            </h2>
+
+            <p class="text-lg text-gray-700 mb-4">Sekarang, mari kita pahami *ilmu* di balik jaringan yang membuat koneksi itu mungkin! Kita akan belajar tentang Jaringan Komputer, Jaringan Lokal, dan Internet (Jaringan Global).</p>
+            
+            <div class="bg-indigo-50 p-6 rounded-xl shadow-inner mb-6">
+                <h3 class="text-2xl font-bold text-indigo-700 mb-3">Infografis Interaktif: Jaringan Lokal vs Global</h3>
+                <div id="infografis" class="space-y-4">
+                    <!-- Kartu Konsep 1: Jaringan Komputer -->
+                    <div class="p-4 bg-white rounded-lg shadow cursor-pointer hover:bg-indigo-100 transition duration-150" onclick="showPopup('konsep1')">
+                        <span class="font-semibold text-indigo-600">Jaringan Komputer:</span> Kumpulan 2 atau lebih perangkat yang terhubung.
+                        <p id="konsep1-popup" class="hidden mt-2 text-sm text-gray-600 bg-gray-50 p-2 rounded-md border-l-2 border-indigo-400">
+                            Analogi Panca Cinta: Jaringan adalah seperti hubungan pertemanan, di mana setiap orang terhubung untuk berbagi informasi.
+                        </p>
+                    </div>
+
+                    <!-- Kartu Konsep 2: Jaringan Lokal (LAN) -->
+                    <div class="p-4 bg-white rounded-lg shadow cursor-pointer hover:bg-indigo-100 transition duration-150" onclick="showPopup('konsep2')">
+                        <span class="font-semibold text-indigo-600">Jaringan Lokal (LAN):</span> Jaringan yang mencakup wilayah kecil (rumah, sekolah, kantor).
+                        <p id="konsep2-popup" class="hidden mt-2 text-sm text-gray-600 bg-gray-50 p-2 rounded-md border-l-2 border-indigo-400">
+                            Analogi Panca Cinta: Ini seperti **lingkaran pertemanan kecil** atau keluarga inti, yang saling terhubung dan berbagi sumber daya.                         </p>
+                    </div>
+
+                    <!-- Kartu Konsep 3: Internet (Jaringan Global) -->
+                    <div class="p-4 bg-white rounded-lg shadow cursor-pointer hover:bg-indigo-100 transition duration-150" onclick="showPopup('konsep3')">
+                        <span class="font-semibold text-indigo-600">Internet:</span> Jaringan raksasa (Global) yang menghubungkan jutaan LAN di seluruh dunia.
+                        <p id="konsep3-popup" class="hidden mt-2 text-sm text-gray-600 bg-gray-50 p-2 rounded-md border-l-2 border-indigo-400">
+                            Analogi Panca Cinta: Ini adalah **hubungan seluruh umat manusia** di bumi, menunjukkan betapa luasnya Cinta Sesama.                         </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Asesmen Formatif 3 (Kuis Gamifikasi / Pilihan Ganda) -->
+            <div class="p-6 bg-yellow-50 border border-yellow-200 rounded-lg">
+                <h3 class="text-xl font-semibold text-yellow-700 mb-4">Kuis Konsep (Formatif 3)</h3>
+                <div id="quiz-f3" class="space-y-4">
+                    <!-- Soal 1 (Pilihan Ganda) -->
+                    <div class="p-3 bg-white rounded-lg shadow-sm">
+                        <p class="mb-2 font-medium">1. Jaringan komputer yang hanya mencakup wilayah kecil seperti sekolah atau rumah disebut...</p>
+                        <div class="space-y-1">
+                            <label class="block"><input type="radio" name="f3q1" value="A" class="mr-2"> A. Internet</label>
+                            <label class="block"><input type="radio" name="f3q1" value="B" class="mr-2"> B. Global Network</label>
+                            <label class="block"><input type="radio" name="f3q1" value="C" class="mr-2"> C. Jaringan Lokal (LAN)</label>
+                            <label class="block"><input type="radio" name="f3q1" value="D" class="mr-2"> D. Router</label>
+                        </div>
+                    </div>
+                    <!-- Soal 2 (Pilihan Ganda) -->
+                    <div class="p-3 bg-white rounded-lg shadow-sm">
+                        <p class="mb-2 font-medium">2. Perangkat yang berfungsi menghubungkan banyak perangkat (HP, Laptop) dalam Jaringan Lokal adalah...</p>
+                        <div class="space-y-1">
+                            <label class="block"><input type="radio" name="f3q2" value="A" class="mr-2"> A. Server</label>
+                            <label class="block"><input type="radio" name="f3q2" value="B" class="mr-2"> B. Router/Access Point</label>
+                            <label class="block"><input type="radio" name="f3q2" value="C" class="mr-2"> C. Kabel Power</label>
+                            <label class="block"><input type="radio" name="f3q2" value="D" class="mr-2"> D. Modem</label>
+                        </div>
+                    </div>
+                    <button onclick="checkQuizF3()" class="w-full bg-yellow-500 hover:bg-yellow-600 text-white font-bold py-2 rounded-lg transition duration-150">Cek Jawaban</button>
+                    <div id="f3-feedback" class="mt-4 text-center font-bold"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TAHAP 4: ACTIVE EXPERIMENTATION (Eksperimen Aktif / Penerapan) -->
+        <section id="tahap4" class="module-section bg-white p-6 rounded-xl shadow-lg mb-10">
+            <h2 class="text-3xl font-bold text-gray-800 mb-6 border-b-2 pb-2 text-purple-500">
+                <span class="text-4xl mr-2">4</span> Eksperimen Aktif (Active Experimentation)
+            </h2>
+
+            <p class="text-lg text-gray-700 mb-4">Waktunya menjadi teknisi! Terapkan pengetahuanmu tentang Jaringan Lokal untuk memecahkan masalah praktis. Ini adalah wujud **Cinta Sesama** yang nyata, dengan membantu keluarga mendapatkan koneksi yang lebih baik.</p>
+            
+            <div class="bg-pink-50 p-6 rounded-xl shadow-inner mb-6">
+                <h3 class="text-2xl font-bold text-pink-700 mb-3">Proyek Mandiri: Survei Jaringan Lokal di Rumah</h3>
+                <ol class="list-decimal list-inside space-y-2 text-gray-700">
+                    <li>**Identifikasi Perangkat:** Catat semua perangkat (HP, Laptop, Smart TV) yang terhubung ke Wi-Fi di rumahmu.</li>
+                    <li>**Sketsa Denah Mini:** Gambarkan sketsa sederhana denah rumahmu dan posisi Router/Access Point.</li>
+                    <li>**Analisis Masalah:** Identifikasi 1 (satu) potensi masalah (misalnya, Wi-Fi lambat di kamar tidur) dan tuliskan 1 (satu) solusi sederhananya.</li>
+                </ol>
+                <p class="mt-4 font-semibold text-sm text-pink-600">Panduan Lengkap: Cek perangkat yang terhubung, posisi Router/Access Point, dan potensi penghalang sinyal (tembok tebal, barang elektronik).</p>
+            </div>
+
+            <!-- Asesmen Formatif 4 (Bukti Aksi) -->
+            <div class="p-6 bg-red-50 border border-red-200 rounded-lg">
+                <h3 class="text-xl font-semibold text-red-700 mb-4">Bukti Aksi (Formatif 4)</h3>
+                <form id="form-f4" onsubmit="return handleFormF4(event)">
+                    <div class="mb-4">
+                        <label for="upload-bukti" class="block text-gray-700 font-medium mb-2">Upload Foto/Sketsa Denah Jaringan Lokal di Rumah:</label>
+                        <!-- Karena tidak ada backend, kita akan simulasi input file -->
+                        <input type="file" id="upload-bukti" class="w-full p-2 border border-gray-300 rounded-lg bg-white" required>
+                    </div>
+                    <div class="mb-4">
+                        <label for="kalimat-sesama" class="block text-gray-700 font-medium mb-2">Tuliskan 1 kalimat tentang bagaimana Jaringan Lokal dapat membantu anggota keluargamu (Cinta Sesama):</label>
+                        <textarea id="kalimat-sesama" rows="2" class="w-full p-2 border border-gray-300 rounded-lg focus:ring-red-500 focus:border-red-500" placeholder="Contoh: Dengan jaringan yang baik, adikku bisa belajar daring tanpa putus-putus." required></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-red-500 hover:bg-red-600 text-white font-bold py-2 rounded-lg transition duration-150">Kirim Bukti Aksi</button>
+                    <div id="f4-feedback" class="mt-4 text-center font-bold hidden text-green-700">Bukti Aksi Berhasil Dikirim! Kerja bagus, teknisi!</div>
+                </form>
+            </div>
+        </section>
+
+        <!-- ASESMEN AKHIR (SUMATIF) -->
+        <section id="asesmen" class="module-section bg-gray-100 p-8 rounded-xl shadow-2xl mb-10 border-t-4 border-blue-800">
+            <h2 class="text-3xl font-bold text-gray-800 mb-6 border-b-2 pb-2 text-blue-800">
+                <span class="text-4xl mr-2">★</span> Asesmen Akhir (Sumatif)
+            </h2>
+
+            <!-- Skenario Studi Kasus -->
+            <div class="p-6 bg-blue-100 border-l-4 border-blue-600 rounded-lg mb-6">
+                <h3 class="text-xl font-bold text-blue-800 mb-2">Skenario Budi</h3>
+                <p class="text-gray-700">**Budi** adalah Murid MTsN 4 Klaten. Jaringan Wi-Fi di rumahnya sangat lambat dan sering terputus, terutama saat ia harus mengirim tugas daring. Ayahnya juga sering frustrasi saat bekerja karena internet. Budi ingin mengatasi masalah teknis ini (Informatika) sekaligus bersikap empati dan membantu ayahnya (**Cinta Sesama**).</p>
+            </div>
+
+            <!-- Bentuk Soal/Tagihan -->
+            <form id="form-sumatif" onsubmit="return handleSumatif(event)" class="space-y-6">
+                <!-- Soal 1: Analisis Mapel (Kognitif) -->
+                <div class="p-4 bg-white rounded-lg shadow-md">
+                    <h4 class="text-lg font-semibold text-gray-800 mb-2">1. Analisis Mapel (Kognitif):</h4>
+                    <div class="space-y-3">
+                        <label for="solusi-teknis" class="block text-gray-700">a. Berikan **2 solusi teknis** yang dapat dilakukan Budi untuk memperbaiki koneksi jaringan lokal di rumahnya.</label>
+                        <textarea id="solusi-teknis" rows="3" class="w-full p-2 border border-gray-300 rounded-lg" placeholder="Solusi 1: ... Solusi 2: ..." required></textarea>
+                        
+                        <label for="perbedaan-jaringan" class="block text-gray-700">b. Jelaskan perbedaan mendasar antara **jaringan lokal** di rumah Budi dan **koneksi internet** yang dipakai ayahnya.</label>
+                        <textarea id="perbedaan-jaringan" rows="3" class="w-full p-2 border border-gray-300 rounded-lg" placeholder="Perbedaan Jaringan Lokal dan Internet: ..." required></textarea>
+                    </div>
+                </div>
+
+                <!-- Soal 2: Analisis Nilai (Afektif/Panca Cinta) -->
+                <div class="p-4 bg-white rounded-lg shadow-md">
+                    <h4 class="text-lg font-semibold text-gray-800 mb-2">2. Analisis Nilai (Afektif/Cinta Sesama):</h4>
+                    <label for="analisis-sesama" class="block text-gray-700">Bagaimana sikap Budi dalam mencari solusi jaringan dapat mencerminkan nilai **Cinta Sesama**? Jelaskan minimal 2 alasannya.</label>
+                    <textarea id="analisis-sesama" rows="4" class="w-full p-2 border border-gray-300 rounded-lg" placeholder="Alasan 1: ... Alasan 2: ..." required></textarea>
+                </div>
+
+                <!-- Soal 3: Refleksi Pribadi -->
+                <div class="p-4 bg-white rounded-lg shadow-md">
+                    <h4 class="text-lg font-semibold text-gray-800 mb-2">3. Refleksi Pribadi:</h4>
+                    <label for="refleksi-pribadi" class="block text-gray-700">Tuliskan satu hal yang kamu pelajari tentang pentingnya jaringan komputer dan bagaimana hal itu bisa membantu kamu dalam menunjukkan **Cinta Sesama** kepada orang-orang di sekitarmu.</label>
+                    <textarea id="refleksi-pribadi" rows="3" class="w-full p-2 border border-gray-300 rounded-lg" required></textarea>
+                </div>
+
+                <button type="submit" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 rounded-xl transition duration-150 text-xl shadow-lg">Kirim Asesmen Akhir</button>
+                <div id="sumatif-feedback" class="mt-4 text-center font-bold hidden text-blue-700 text-xl">Terima kasih sudah menyelesaikan Asesmen Akhir!</div>
+            </form>
+        </section>
+
+    </main>
+
+    <footer class="bg-gray-800 text-white p-4 text-center mt-10">
+        <p>&copy; 2024 E-Modul Informatika Fase D | Experiential Learning & KBC</p>
+    </footer>
+
+    <script>
+        // Data Jawaban Kuis Formatif 1
+        const answersF1 = {
+            'f1q1': 'salah', // Internet dan LAN berbeda
+            'f1q2': 'benar'  // Koneksi buruk memang bisa memicu emosi (Cinta Diri)
+        };
+        const answeredF1 = {};
+
+        function checkAnswer(questionId, selectedAnswer) {
+            const feedbackElement = document.getElementById('f1-feedback');
+            const questionElement = document.querySelector(`#quiz-f1 div:has(button[onclick*='${questionId}'])`);
+
+            if (answeredF1[questionId]) return; // Cegah double klik
+
+            answeredF1[questionId] = true;
+            
+            if (selectedAnswer === answersF1[questionId]) {
+                feedbackElement.textContent = "Jawaban Tepat! Lanjut ke soal berikutnya.";
+                feedbackElement.className = "mt-4 text-center font-bold text-green-600";
+                questionElement.style.backgroundColor = '#d1fae5'; // Hijau muda
+                // Disable buttons
+                questionElement.querySelectorAll('button').forEach(btn => btn.disabled = true);
+            } else {
+                feedbackElement.textContent = "Coba pikirkan lagi! (Jawab: " + answersF1[questionId].toUpperCase() + ").";
+                feedbackElement.className = "mt-4 text-center font-bold text-red-600";
+                questionElement.style.backgroundColor = '#fee2e2'; // Merah muda
+            }
+
+            // Cek apakah semua sudah dijawab untuk memberi pesan akhir
+            if (Object.keys(answeredF1).length === Object.keys(answersF1).length) {
+                feedbackElement.textContent = "Semua pertanyaan awal sudah kamu jawab! Lanjut ke Tahap 2.";
+                feedbackElement.className = "mt-4 text-center font-bold text-blue-600";
+            }
+        }
+
+        // Fungsi Pop-up Konsep (Tahap 3)
+        function showPopup(konsepId) {
+            const popup = document.getElementById(konsepId + '-popup');
+            // Sembunyikan semua pop-up lain terlebih dahulu
+            document.querySelectorAll('#infografis p[id$="-popup"]').forEach(p => {
+                if (p.id !== popup.id) {
+                    p.classList.add('hidden');
+                }
+            });
+            // Tampilkan atau sembunyikan pop-up yang diklik
+            popup.classList.toggle('hidden');
+        }
+        
+        // Data Jawaban Kuis Formatif 3
+        const answersF3 = {
+            'f3q1': 'C', // Jaringan Lokal (LAN)
+            'f3q2': 'B'  // Router/Access Point
+        };
+
+        function checkQuizF3() {
+            const q1 = document.querySelector('input[name="f3q1"]:checked')?.value;
+            const q2 = document.querySelector('input[name="f3q2"]:checked')?.value;
+            const feedbackElement = document.getElementById('f3-feedback');
+            let score = 0;
+
+            if (q1 === answersF3['f3q1']) {
+                score++;
+                document.querySelector('input[name="f3q1"][value="C"]').parentElement.style.backgroundColor = '#d1fae5';
+            } else if (q1) {
+                document.querySelector('input[name="f3q1"]:checked').parentElement.style.backgroundColor = '#fee2e2';
+                document.querySelector('input[name="f3q1"][value="C"]').parentElement.style.backgroundColor = '#d1fae5'; // Tunjukkan jawaban benar
+            }
+            
+            if (q2 === answersF3['f3q2']) {
+                score++;
+                document.querySelector('input[name="f3q2"][value="B"]').parentElement.style.backgroundColor = '#d1fae5';
+            } else if (q2) {
+                 document.querySelector('input[name="f3q2"]:checked').parentElement.style.backgroundColor = '#fee2e2';
+                 document.querySelector('input[name="f3q2"][value="B"]').parentElement.style.backgroundColor = '#d1fae5'; // Tunjukkan jawaban benar
+            }
+
+            feedbackElement.textContent = `Skormu: ${score} dari ${Object.keys(answersF3).length}. Terus Semangat Belajar Konsep!`;
+            feedbackElement.className = "mt-4 text-center font-bold " + (score === 2 ? "text-green-700" : "text-orange-700");
+        }
+
+        // Fungsi Handle Formatif 4
+        function handleFormF4(event) {
+            event.preventDefault(); // Mencegah form submit default
+            const fileInput = document.getElementById('upload-bukti');
+            const kalimatSesama = document.getElementById('kalimat-sesama').value;
+            const feedbackElement = document.getElementById('f4-feedback');
+
+            if (fileInput.files.length > 0 && kalimatSesama.trim() !== '') {
+                // Simulasi pengiriman data
+                console.log("Bukti Aksi Terkirim. File:", fileInput.files[0].name, "Kalimat:", kalimatSesama);
+                
+                // Tampilkan pesan sukses
+                feedbackElement.classList.remove('hidden');
+                document.getElementById('form-f4').querySelector('button[type="submit"]').disabled = true;
+
+                // Scroll ke Asesmen Akhir
+                setTimeout(() => {
+                    document.getElementById('asesmen').scrollIntoView({ behavior: 'smooth' });
+                }, 1500);
+
+            } else {
+                 // Tidak menggunakan alert(), ganti dengan pesan di UI
+                feedbackElement.textContent = "Mohon lengkapi kedua isian (File dan Kalimat) untuk mengirim Bukti Aksi.";
+                feedbackElement.className = "mt-4 text-center font-bold text-red-700";
+                feedbackElement.classList.remove('hidden');
+            }
+            return false;
+        }
+
+        // Fungsi Handle Asesmen Sumatif
+        function handleSumatif(event) {
+            event.preventDefault();
+            const feedbackElement = document.getElementById('sumatif-feedback');
+            
+            // Log semua jawaban (simulasi pengiriman ke database/guru)
+            const jawaban = {
+                solusiTeknis: document.getElementById('solusi-teknis').value,
+                perbedaanJaringan: document.getElementById('perbedaan-jaringan').value,
+                analisisSesama: document.getElementById('analisis-sesama').value,
+                refleksiPribadi: document.getElementById('refleksi-pribadi').value,
+            };
+
+            // Validasi sederhana (semua terisi)
+            const allFilled = Object.values(jawaban).every(val => val.trim() !== '');
+
+            if (allFilled) {
+                console.log("Asesmen Akhir Dikirim:", jawaban);
+                
+                feedbackElement.classList.remove('hidden');
+                document.getElementById('form-sumatif').querySelector('button[type="submit"]').disabled = true;
+
+                // Opsional: Reset form atau beri tanda selesai
+                document.getElementById('form-sumatif').reset();
+            } else {
+                 feedbackElement.textContent = "Mohon pastikan semua isian Asesmen Akhir telah terisi.";
+                 feedbackElement.className = "mt-4 text-center font-bold text-red-700";
+                 feedbackElement.classList.remove('hidden');
+            }
+            return false;
+        }
+
+        // Auto-scroll ke TAHAP 1 saat dimuat
+        window.onload = function() {
+            setTimeout(() => {
+                document.getElementById('tahap1').scrollIntoView({ behavior: 'smooth' });
+            }, 500); // Tunggu sebentar agar loading selesai
+        };
+
+    </script>
+</body>
+</html>
